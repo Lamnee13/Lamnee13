@@ -3,9 +3,22 @@
 <img src="Khong_Co_Tieu_e5_20261208005134.png" width="1000"/>
 <h2 align="center">∘˚˳°⁽⁽ଘCall me Lam!ଓ⁾⁾｡☆</h2>
 <p align="center">
-```𝘚𝘢𝘺 𝘺𝘦𝘴 𝘵𝘰 𝘩𝘦𝘢𝘷𝘦𝘯, 𝘴𝘢𝘺 𝘺𝘦𝘴 𝘵𝘰 𝘮𝘦.```
 <img src="Khong_Co_Tieu_e3_20261208003556.png" width="600"/>
-<img src="tumblr_4e653f4a2006a97c67fe9d4246c55d06_f40f6209_540.png" width="500"/>
+  ```𝘚𝘢𝘺 𝘺𝘦𝘴 𝘵𝘰 𝘩𝘦𝘢𝘷𝘦𝘯, 𝘴𝘢𝘺 𝘺𝘦𝘴 𝘵𝘰 𝘮𝘦.```
+<img 
+src="Khong_Co_Tieu_e2_20261208003017.png" width="500"/>
+<small>˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹
+
+…My moon and me, not as good as we've been
+
+It's the dirtiest clean I know
+
+My care, my coat leave on a high note
+
+There's nowhere to go, there's nowhere to go
+
+⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹</small>
+
 ₊˚⊹ 𐙚 ✦ About me 𓂃 ࣪˖ ִֶָ
 
 ୨୧ I'm 19 years old ♡
