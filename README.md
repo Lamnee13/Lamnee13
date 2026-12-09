@@ -4,7 +4,11 @@
 <h2 align="center">∘˚˳°⁽⁽ଘCall me Lam!ଓ⁾⁾｡☆</h2>
 <p align="center">
 <img src="Khong_Co_Tieu_e3_20261208003556.png" width="600"/>
-  ```𝘚𝘢𝘺 𝘺𝘦𝘴 𝘵𝘰 𝘩𝘦𝘢𝘷𝘦𝘯, 𝘴𝘢𝘺 𝘺𝘦𝘴 𝘵𝘰 𝘮𝘦.```
+ <div align="center">
+<pre>
+```𝘚𝘢𝘺 𝘺𝘦𝘴 𝘵𝘰 𝘩𝘦𝘢𝘷𝘦𝘯, 𝘴𝘢𝘺 𝘺𝘦𝘴 𝘵𝘰 𝘮𝘦.```
+</pre>
+ </div>
 <img 
 src="Khong_Co_Tieu_e2_20261208003017.png" width="500"/>
 <small>˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹
@@ -28,6 +32,7 @@ There's nowhere to go, there's nowhere to go
 ୨୧ I'm 19 years old ♡
 
 ₊˚⊹ ───── ✧  ───── ⊹˚₊
+
 ![GIF](./0fca0c5c79d71d39112b4936992a0676.gif )
 > 𓆩♡𓆪 Pronouns: anything you want!
 >
@@ -40,6 +45,8 @@ There's nowhere to go, there's nowhere to go
 > 𓆩♡𓆪 I really love Lana Del Rey and beabadoobee's music!
 
 ₊˚⊹ ───── ☆ ───── ⊹˚₊
+
+
 <img src="tumblr_d93a4ef790accb6976c5e13c53927d06_696356ba_2048.png" width="1000"/>
 <img src="Không Có Tiêu Đề472_20260826210423.png" width="1000"/>
 <div align="center">
