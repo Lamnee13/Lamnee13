@@ -19,6 +19,10 @@ There's nowhere to go, there's nowhere to go
 
 ⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹</small>
 
+<p align="center">
+<img src="./Khong_Co_Tieu_e6_20261208010052.png " width="200">
+</p>
+
 ₊˚⊹ 𐙚 ✦ About me 𓂃 ࣪˖ ִֶָ
 
 ୨୧ I'm 19 years old ♡
