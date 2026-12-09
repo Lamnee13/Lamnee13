@@ -1,11 +1,9 @@
 <div align="center">
   
-![GIF](./245a7eaf38d8830658c482962a4ef567.gif )
 <img src="Khong_Co_Tieu_e5_20261208005134.png" width="1000"/>
-<img src="Không Có Tiêu Đề472_20260826210400.png" width="1000"/>
 <h2 align="center">∘˚˳°⁽⁽ଘCall me Lam!ଓ⁾⁾｡☆</h2>
 <p align="center">
- <h2 align="center">multi-fandom ૮꒰ ˶• ༝ •˶꒱ა  ♡</h2>
+```𝘚𝘢𝘺 𝘺𝘦𝘴 𝘵𝘰 𝘩𝘦𝘢𝘷𝘦𝘯, 𝘴𝘢𝘺 𝘺𝘦𝘴 𝘵𝘰 𝘮𝘦.```
 <img src="Khong_Co_Tieu_e3_20261208003556.png" width="600"/>
 <img src="tumblr_4e653f4a2006a97c67fe9d4246c55d06_f40f6209_540.png" width="500"/>
 ₊˚⊹ 𐙚 ✦ About me 𓂃 ࣪˖ ִֶָ
