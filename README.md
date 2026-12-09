@@ -33,6 +33,10 @@ There's nowhere to go, there's nowhere to go
 
 ₊˚⊹ ───── ✧  ───── ⊹˚₊
 
+  —    . . .   ꣑ৎ
+ι never ִ 𝗍𝗁᥆𝗎𝗀𝗁𝗍 ι 𝗐ꪮυ𝗅𝖽 𝗁ɑ𝗏𝖾 𝗍𝗁ᧉ ִ︵  𝖢𝗁α𝗇𝖼ᧉ 𝗍𝗈 ·meet ִ 𝘄ι𝘁𝗵 𝘆𝗼𝘂
+𝐥𝗂𝗄𝖾 𝗍𝗁𝗂𝗌 𝖺𝗀𐐼𝗂𝗇    ᯓ ᡣ𐭩   .
+
 ![GIF](./0fca0c5c79d71d39112b4936992a0676.gif )
 > 𓆩♡𓆪 Pronouns: anything you want!
 >
