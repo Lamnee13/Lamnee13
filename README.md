@@ -41,12 +41,6 @@ There's nowhere to go, there's nowhere to go
 <p align="center">
 ₊˚⊹ ───── ✧  ───── ⊹˚₊
   
-<p align="center">
-<pre>
-     ꒰ঌ ⏔⏔⏔ 𓂃 ♡ 𓂃 ⏔⏔⏔ ໒꒱
-</pre>
-</div>
-
 > 𓆩♡𓆪 Pronouns: anything you want!
 >
 > 𓆩♡𓆪 I always offtab / spend a lot of time playin' another games
@@ -63,5 +57,12 @@ There's nowhere to go, there's nowhere to go
 <img src="IMG_6349.jpg" width="1000"/>
 <img src="Khong_Co_Tieu_e5_20261208005116.png" width="1000"/>
 <div align="center">
+
+<p align="center">
+<pre>
+꒰ঌ ⏔⏔⏔ 𓂃 ♡ 𓂃 ⏔⏔⏔ ໒꒱
+</pre>
+</div>
+
         
 
