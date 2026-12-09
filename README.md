@@ -1,16 +1,18 @@
 <div align="center">
   
 <img src="Khong_Co_Tieu_e5_20261208005134.png" width="1000"/>
-<h2 align="center">∘˚˳°⁽⁽ଘCall me Lam!ଓ⁾⁾｡☆</h2>
+<h2 align="center">∘˚˳°Call me Lam!ଓ⁾⁾｡☆</h2>
 <p align="center">
 <img src="Khong_Co_Tieu_e3_20261208003556.png" width="600"/>
  <div align="center">
 <pre>
-```𝘚𝘢𝘺 𝘺𝘦𝘴 𝘵𝘰 𝘩𝘦𝘢𝘷𝘦𝘯, 𝘴𝘢𝘺 𝘺𝘦𝘴 𝘵𝘰 𝘮𝘦.```
+```(੭୧‿⏔⏔⏔ ⑅ ꒰ 𓏵 ꒱⑅ ⏔⏔⏔‿୨୧)```
 </pre>
  </div>
 <img 
 src="Khong_Co_Tieu_e2_20261208003017.png" width="500"/>
+   
+<p align="center">
 <small>˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹
 
 …My moon and me, not as good as we've been
@@ -27,17 +29,24 @@ There's nowhere to go, there's nowhere to go
 <img src="./Khong_Co_Tieu_e6_20261208010052.png " width="200">
 </p>
 
-₊˚⊹ 𐙚 ✦ About me 𓂃 ࣪˖ ִֶָ
-
-୨୧ I'm 19 years old ♡
-
-₊˚⊹ ───── ✧  ───── ⊹˚₊
-
-  —    . . .   ꣑ৎ
+—    . . .   ꣑ৎ
 ι never ִ 𝗍𝗁᥆𝗎𝗀𝗁𝗍 ι 𝗐ꪮυ𝗅𝖽 𝗁ɑ𝗏𝖾 𝗍𝗁ᧉ ִ︵  𝖢𝗁α𝗇𝖼ᧉ 𝗍𝗈 ·meet ִ 𝘄ι𝘁𝗵 𝘆𝗼𝘂
 𝐥𝗂𝗄𝖾 𝗍𝗁𝗂𝗌 𝖺𝗀𐐼𝗂𝗇    ᯓ ᡣ𐭩   .
 
-![GIF](./0fca0c5c79d71d39112b4936992a0676.gif )
+<pre>
+₊˚⊹ 𐙚 ✦ About me 𓂃 ࣪˖ ִֶָ
+</pre>
+</div>
+
+<p align="center">
+₊˚⊹ ───── ✧  ───── ⊹˚₊
+  
+<p align="center">
+<pre>
+     ꒰ঌ ⏔⏔⏔ 𓂃 ♡ 𓂃 ⏔⏔⏔ ໒꒱
+</pre>
+</div>
+
 > 𓆩♡𓆪 Pronouns: anything you want!
 >
 > 𓆩♡𓆪 I always offtab / spend a lot of time playin' another games
@@ -47,7 +56,7 @@ There's nowhere to go, there's nowhere to go
 > 𓆩♡𓆪 Artist & Writer
 >
 > 𓆩♡𓆪 I really love Lana Del Rey and beabadoobee's music!
-
+<p align="center">
 ₊˚⊹ ───── ☆ ───── ⊹˚₊
 
 
