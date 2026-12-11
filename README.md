@@ -1,6 +1,8 @@
 <div align="center">
-  
 <img src="Khong_Co_Tieu_e5_20261208005134.png" width="1000"/>
+
+<img src="https://komarev.com/ghpvc/?username=Mraw1709&label=%F0%90%94%8C%D5%9E.%20.%D5%9E%F0%90%A6%AF%20%E1%93%82%E1%82%83&color=D9A65B&label_color=594638&style=for-the-badge" width="100">
+
 <h2 align="center">∘˚˳°Call me Lam!ଓ⁾⁾｡☆</h2>
 <p align="center">
 <img src="Khong_Co_Tieu_e3_20261208003556.png" width="600"/>
