@@ -7,7 +7,7 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=F7C905&width=435&lines=%EA%92%B0%E1%83%90+%F0%9D%96%A0+%F0%9D%97%89%F0%9D%96%BA%F0%9D%97%8B%F0%9D%96%BA%F0%9D%96%BD%F0%9D%97%82%F0%9D%97%8C%E1%A7%89+%F0%9D%97%86%F0%9D%96%BA%F0%9D%96%BD%E1%A7%89+%F0%9D%96%BF%F0%9D%97%88%F0%9D%97%8B+%F0%9D%97%83%CF%85%F0%9D%97%8C%F0%9D%97%8D+%F0%9D%97%8D%F0%9D%97%81%E1%A7%89+%F0%9D%97%8D%F0%9D%97%90%F0%9D%97%88+%F0%9D%97%88%F0%9D%96%BF+%F0%9D%98%82%F0%9D%97%8C+%2C+%E2%94%88+)](https://git.io/typing-svg)
 <p align="center">
-<img src="Khong_Co_Tieu_e3_20261208003556.png" width="300"/>
+<img src="Khong_Co_Tieu_e3_20261208003556.png" width="250"/>
  <div align="center">
 <pre>
 ```(੭୧‿⏔⏔⏔ ⑅ ꒰ 𓏵 ꒱⑅ ⏔⏔⏔‿୨୧)```
