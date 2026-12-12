@@ -3,7 +3,9 @@
 
 <img src="https://komarev.com/ghpvc/?username=Mraw1709&label=%F0%90%94%8C%D5%9E.%20.%D5%9E%F0%90%A6%AF%20%E1%93%82%E1%82%83&color=D9A65B&label_color=594638&style=for-the-badge" width="100">
 
-<h2 align="center">∘˚˳°Call me Lam!ଓ⁾⁾｡☆</h2>
+<h2 align="center">Call me Lam!ᓚᘏᗢ </h2>
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=F7C905&width=435&lines=%EA%92%B0%E1%83%90+%F0%9D%96%A0+%F0%9D%97%89%F0%9D%96%BA%F0%9D%97%8B%F0%9D%96%BA%F0%9D%96%BD%F0%9D%97%82%F0%9D%97%8C%E1%A7%89+%F0%9D%97%86%F0%9D%96%BA%F0%9D%96%BD%E1%A7%89+%F0%9D%96%BF%F0%9D%97%88%F0%9D%97%8B+%F0%9D%97%83%CF%85%F0%9D%97%8C%F0%9D%97%8D+%F0%9D%97%8D%F0%9D%97%81%E1%A7%89+%F0%9D%97%8D%F0%9D%97%90%F0%9D%97%88+%F0%9D%97%88%F0%9D%96%BF+%F0%9D%98%82%F0%9D%97%8C+%2C+%E2%94%88+)](https://git.io/typing-svg)
 <p align="center">
 <img src="Khong_Co_Tieu_e3_20261208003556.png" width="600"/>
  <div align="center">
