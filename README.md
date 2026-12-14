@@ -45,9 +45,9 @@ There's nowhere to go, there's nowhere to go
 <p align="center">
 ₊˚⊹ ───── ✧  ───── ⊹˚₊
   
-> 𓆩♡𓆪 I always offtab / spend a lot of time playin' another games
+> 𓆩♡𓆪 Mostly Offtab + AFK / spend a lot of time playin' another games
 >
-> 𓆩♡𓆪 Currently obsessed with Reverse: 1999 / Forsaken / Unstable SMP! ^_^
+> 𓆩♡𓆪 Currently obsessed with Reverse: 1999 / Forsaken / Unstable SMP / The mimic! ૮₍ •̀  •́ ₎ა
 >
 > 𓆩♡𓆪 Artist & Writer
 >
