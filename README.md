@@ -49,7 +49,7 @@ There's nowhere to go, there's nowhere to go
 
 >I'm pretty picky and have a short temper, so please don't push my boundaries or take jokes too far.
 
->I don't usually approach people first or actively look for new friends. I mostly stick with my friends, but I'm always open to making new friends if you want to, too ! I really enjoy that.
+>I don't usually approach people first or actively look for new friends. I mostly stick with my friends, but I'm always open to making new friends if you want to, too ! I'd really enjoy that.
 
 >Please don't be rude or make overly personal jokes if we're not close. Honestly, even if we are, there are still some jokes I'm not comfortable with.
 
