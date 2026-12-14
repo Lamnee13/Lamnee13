@@ -81,7 +81,7 @@ _____
 <p align="center">
 ₊˚⊹ ───── ☆ ───── ⊹˚₊
  <details>
-<summary>▼ <font color="#F1BA85">My Gangs !! /ᐠ - ˕ -マ</font></summary>
+<summary>▼ <font color="#F1BA85">My Gang !! /ᐠ - ˕ -マ</font></summary>
 
 <p align="center">
 ʚ 
