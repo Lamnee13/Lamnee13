@@ -53,7 +53,9 @@ There's nowhere to go, there's nowhere to go
 
 >Please don't be rude or make overly personal jokes if we're not close. Honestly, even if we are, there are still some jokes I'm not comfortable with.
 
->My only real issue is that I don't like Azuretime being separated or shipped with other characters. 
+>My only real issue is that I don't like Azuretime being shipped with other characters. 
+
+________
   
 > 𓆩♡𓆪 Mostly Offtab + AFK / spend a lot of time playin' another games
 >
