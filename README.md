@@ -1,4 +1,4 @@
-<div align="center">
+0<div align="center">
 <img src="Khong_Co_Tieu_e5_20261208005134.png" width="1000"/>
 
 <img src="https://komarev.com/ghpvc/?username=Mraw1709&label=%F0%90%94%8C%D5%9E.%20.%D5%9E%F0%90%A6%AF%20%E1%93%82%E1%82%83&color=D9A65B&label_color=594638&style=for-the-badge" width="100">
@@ -53,7 +53,11 @@ There's nowhere to go, there's nowhere to go
 
 >Please don't be rude or make overly personal jokes if we're not close. Honestly, even if we are, there are still some jokes I'm not comfortable with.
 
->My only issue is that I don't like Azuretime being shipped with other characters. 
+>My only issue is that I don't like Azuretime being shipped with other characters.
+
+>I give the same energy i receive, so let's keep things respectful.
+
+>I'm not really a fan of drama or negative vibes. They can easily affect my mood, so I'd rather keep things chill between us.
 
 >If you're not comfortable with yumeship / charocchar (fictional characters only!) , we may have to reconsider 𐔌՞ ܸ. .ܸ՞𐦯... 
 
