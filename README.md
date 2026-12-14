@@ -55,25 +55,30 @@ There's nowhere to go, there's nowhere to go
 <p align="center">
 ₊˚⊹ ───── ☆ ───── ⊹˚₊
  <details>
-<summary>▼ <font color="#F1BA85">My Gangs !!</font></summary>
+<summary>▼ <font color="#F1BA85">My Gangs !! /ᐠ - ˕ -マ</font></summary>
 
 <p align="center">
+ʚ 
 <a href="https://github.com/Orelie2qqq" style="color:#F1BA85;">
   @Orelie2qqq
 </a>
-
+୨ৎ
 <a href="https://github.com/smoveiky" style="color:#F1BA85;">
   @smoveiky
 </a>
+୨ৎ
 <a href="https://github.com/r-yz97" style="color:#F1BA85;">
   @r-yz97
 </a> 
+୨ৎ
 <a href="https://github.com/Phong1618" style="color:#F1BA85;">
   @Phong1618
 </a> 
+୨ৎ
 <a href="https://github.com/Yto1976" style="color:#F1BA85;">
-  @Yto1976
-</a>
+  @Yto1976 
+</a> ɞ
+ 
 </p>
 </details>
 
