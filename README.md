@@ -55,9 +55,12 @@ There's nowhere to go, there's nowhere to go
 
 >My only issue is that I don't like Azuretime being shipped with other characters. 
 
-________
-  
-> 𓆩♡𓆪 Mostly Offtab + AFK / spend a lot of time playin' another games
+>If you're not comfortable with yumeship / charocchar, we may have to reconsider 𐔌՞ ܸ. .ܸ՞𐦯... 
+
+______
+ 
+> 𓆩♡𓆪 Mostly Offtab +
+> AFK / spend a lot of time playin' another games
 >
 > 𓆩♡𓆪 Fandom i'm into : Reverse: 1999 / Forsaken / Unstable SMP / The mimic! ૮₍ •̀  •́ ₎ა
 >
