@@ -82,6 +82,22 @@ There's nowhere to go, there's nowhere to go
 </p>
 </details>
 
+>°   .•   .°   .•   .°   °   .•   .°   .•   .°    °   .•   .°   .•   .°  °   .•   .°   .•   .°
+
+<details>
+<summary>▼ <font color="#F1BA85">Devils!!! ૮₍ •̀ ᴖ •́ ₎ა</font></summary>
+
+୨ৎ <a href="https://github.com/Mraw1709 " style="color:#F1BA85;">
+  @Mraw1709
+</a>
+☜
+<a href="https://github.com/cryingovermath  " style="color:#F1BA85;">
+  @cryingovermath
+</a> ୨ৎ
+
+</p>
+</details>
+
 
 <img src="IMG_6349.jpg" width="1000"/>
       <p align="center">
