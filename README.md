@@ -67,6 +67,10 @@ ________
 
 _________
 
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&pause=1000&color=F7D0159D&background=FFD52435&width=435&lines=.%F0%9D%96%A4%F0%9D%97%8F%E1%A7%89%F0%9D%97%87+%F0%9D%9F%88%F0%9D%97%8D%E1%A7%89%F0%9D%97%8B%F0%9D%97%87%F0%9D%97%82%F0%9D%97%8D%F0%9D%97%92+%F0%9D%97%90%F0%9D%97%88%CF%85%F0%9D%97%85%F0%9D%96%BD%F0%9D%97%87'%F0%9D%97%8D+%F0%9D%96%BB%E1%A7%89+%E1%A7%89%F0%9D%97%87%F0%9D%97%88%CF%85%F0%9D%97%80%F0%9D%97%81+%F0%9D%96%BF%F0%9D%97%88%F0%9D%97%8B+%F0%9D%97%8D%F0%9D%97%81%E1%A7%89+%F0%9D%97%8D%F0%9D%97%90%F0%9D%97%88+%F0%9D%97%88%F0%9D%96%BF+%F0%9D%99%AA%F0%9D%97%8C.+)](https://git.io/typing-svg)
+
+_____
+
 <p align="center">
 ₊˚⊹ ───── ☆ ───── ⊹˚₊
  <details>
@@ -113,10 +117,10 @@ _________
 </p>
 </details>
 
-
-<img src="IMG_6349.jpg" width="1000"/>
-      <p align="center">
+<p align="center">
         ``𓆝 ｡˚ 𓆟 ˚｡ 𓆞```
+<img src="IMG_6349.jpg" width="1000"/>
+      
 <img src="Khong_Co_Tieu_e5_20261208005116.png" width="1000"/>
 <div align="center">
 
