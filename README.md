@@ -126,6 +126,7 @@ _____
 
 <p align="center">
         ``𓆝 ｡˚ 𓆟 ˚｡ 𓆞```
+ ______
 <img src="IMG_6349.jpg" width="1000"/>
       
 <img src="Khong_Co_Tieu_e5_20261208005116.png" width="1000"/>
