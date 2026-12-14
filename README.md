@@ -64,6 +64,9 @@ ________
 > 𓆩♡𓆪 Artist & Writer
 >
 > 𓆩♡𓆪 I really love Lana Del Rey and beabadoobee's music!
+
+_________
+
 <p align="center">
 ₊˚⊹ ───── ☆ ───── ⊹˚₊
  <details>
