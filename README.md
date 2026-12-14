@@ -54,10 +54,33 @@ There's nowhere to go, there's nowhere to go
 > 𓆩♡𓆪 I really love Lana Del Rey and beabadoobee's music!
 <p align="center">
 ₊˚⊹ ───── ☆ ───── ⊹˚₊
+ <details>
+<summary>▼ <font color="#F1BA85">My Gangs !!</font></summary>
+
+<p align="center">
+<a href="https://github.com/Orelie2qqq" style="color:#F1BA85;">
+  @Orelie2qqq
+</a>
+
+<a href="https://github.com/smoveiky" style="color:#F1BA85;">
+  @smoveiky
+</a>
+<a href="https://github.com/r-yz97" style="color:#F1BA85;">
+  @r-yz97
+</a> 
+<a href="https://github.com/Phong1618" style="color:#F1BA85;">
+  @Phong1618
+</a> 
+<a href="https://github.com/Yto1976" style="color:#F1BA85;">
+  @Yto1976
+</a>
+</p>
+</details>
 
 
 <img src="IMG_6349.jpg" width="1000"/>
-``𓆝 ｡˚ 𓆟 ˚｡ 𓆞```
+      <p align="center">
+        ``𓆝 ｡˚ 𓆟 ˚｡ 𓆞```
 <img src="Khong_Co_Tieu_e5_20261208005116.png" width="1000"/>
 <div align="center">
 
