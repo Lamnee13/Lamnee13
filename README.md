@@ -55,7 +55,7 @@ There's nowhere to go, there's nowhere to go
 
 >My only issue is that I don't like Azuretime being shipped with other characters. 
 
->If you're not comfortable with yumeship / charocchar, we may have to reconsider 𐔌՞ ܸ. .ܸ՞𐦯... 
+>If you're not comfortable with yumeship / charocchar (fictional characters only!) , we may have to reconsider 𐔌՞ ܸ. .ܸ՞𐦯... 
 
 ______
  
