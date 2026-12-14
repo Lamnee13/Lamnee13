@@ -53,7 +53,7 @@ There's nowhere to go, there's nowhere to go
 
 >Please don't be rude or make overly personal jokes if we're not close. Honestly, even if we are, there are still some jokes I'm not comfortable with.
 
->My only real issue is that I don't like Azuretime being shipped with other characters. 
+>My only issue is that I don't like Azuretime being shipped with other characters. 
 
 ________
   
