@@ -45,7 +45,7 @@ There's nowhere to go, there's nowhere to go
 <p align="center">
 ₊˚⊹ ───── ✧  ───── ⊹˚₊
 
-<h2 align="center">BB DNI!!! </h2>
+<h2 align="center">Boundary Breakers DNI !!! </h2>
 
 >I'm pretty picky and have a short temper, so please don't push my boundaries or take jokes too far.
 
